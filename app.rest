@@ -1,0 +1,15 @@
+### ping test
+GET http://localhost:8000/ping
+
+###
+
+### Get embeddings for an image
+POST http://localhost:8000/get_embeddings
+Content-Type: multipart/form-data; boundary=----WebKitFormBoundary7MA4YWxkTrZu0gW
+
+------WebKitFormBoundary7MA4YWxkTrZu0gW
+Content-Disposition: form-data; name="file"; filename="ACDC.jpg"
+Content-Type: image/jpeg
+
+< ./models/ACDC.jpg
+------WebKitFormBoundary7MA4YWxkTrZu0gW--
